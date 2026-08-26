@@ -1,0 +1,21 @@
+# Core deep learning
+torch>=2.1.0
+
+# Protein language model (real ESM-2, via HuggingFace)
+transformers>=4.38.0
+
+# FastText subword embeddings
+gensim>=4.3.0
+
+# Structural feature extraction (real phi/psi from AlphaFold DB structures)
+biopython>=1.81
+requests>=2.31.0
+
+# Scientific / numerical computing
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+
+# Plotting (ROC/PR curves, t-SNE)
+matplotlib>=3.7.0

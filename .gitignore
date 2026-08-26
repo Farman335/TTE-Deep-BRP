@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+data/*.fasta
+data/structures/
+data/accessions.txt
+checkpoints/*.pt
+results/*.npz
+results/*.png
+.DS_Store
+*.egg-info/
